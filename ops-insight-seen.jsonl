@@ -52622,3 +52622,6 @@
 {"uri": "at://did:plc:dcj43mh4765fjsckasy5qhf6/app.bsky.feed.post/3n4aj6ivlk22p", "author_handle": "scoutedai.bsky.social", "status": "not_insight", "ts": "2026-12-09T17:05:32Z"}
 {"uri": "at://did:plc:ub23a4lfgt5bjsso5ycxv3xt/app.bsky.feed.post/3n4aitcuuck2r", "author_handle": "thedroptimes.bsky.social", "status": "not_insight", "ts": "2026-12-09T17:05:32Z"}
 {"uri": "at://did:plc:oizhyje3mw3nsiv66vqxfuj6/app.bsky.feed.post/3n4ag726yso2b", "author_handle": "seldondance.bsky.social", "status": "posted", "ts": "2026-12-09T17:05:35Z"}
+{"uri": "at://did:plc:3mbqqo3dxddhl7nwqmghsn6a/app.bsky.feed.post/3n4cbkkcume2x", "author_handle": "cslg-bot.bsky.social", "status": "extract_empty", "ts": "2026-12-10T07:00:33Z"}
+{"uri": "at://did:plc:dscit7ts5azffzksgql5idlz/app.bsky.feed.post/3n4cbgvk4vu2b", "author_handle": "csdc-bot.bsky.social", "status": "posted", "ts": "2026-12-10T07:00:37Z"}
+{"uri": "at://did:plc:df4dbsajjtvbbjn5poliesvs/app.bsky.feed.post/3n4cbfr6t4r2t", "author_handle": "csai-bot.bsky.social", "status": "posted", "ts": "2026-12-10T07:00:41Z"}
